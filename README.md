@@ -83,3 +83,8 @@ EcommerceDataExtractor/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+## Dashboard Preview
+
+![E-commerce Dashboard](assets/dashboard_preview.png)
+
+The dashboard provides an overview of extracted products, category distribution, average prices, and stock levels.
